@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ML Week 1 Dashboard</title>
+  <img src="assets/images/undraw_charts_31si.svg" alt="ML Chart">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>ML Model Showdown</h1>
+      <p>Week 1 — Decision Boundaries on Titanic Dataset</p>
+    </div>
+    <div class="hero-img">
+      <img src="assets/images/chart.svg" alt="ML Chart">
+    </div>
+  </section>
+
+  <section class="models">
+    <div class="card">
+      <h2>Logistic Regression</h2>
+      <div class="best-badge">🏆 Best Model</div>
+      <span class="badge">78.9%</span>
+      <p>Linear decision boundary</p>
+      <p class="cv">CV Mean: 78.9% ± 3.06</p>
+    </div>
+    <div class="card">
+      <h2>KNN</h2>
+      <span class="badge">67.0%</span>
+      <p>Distance based boundary</p>
+      <p class="cv">CV Mean: 67.0% ± 5.53</p>
+    </div>
+    <div class="card">
+      <h2>Decision Tree</h2>
+      <span class="badge">77.5%</span>
+      <p>Rule based splits</p>
+      <p class="cv">CV Mean: 77.5% ± 4.41</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Built during ML Week 1 — June 2026 | <a href="#">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

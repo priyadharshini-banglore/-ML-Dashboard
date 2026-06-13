@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f1a;
+  color: #ffffff;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: #1a1a2e;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #00d4aa;
+  margin-bottom: 12px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #aaaaaa;
+}
+
+.hero-img img {
+  width: 380px;
+}
+
+/* Cards */
+.models {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 60px 80px;
+}
+
+.card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 212, 170, 0.2);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+.badge {
+  background: #00d4aa;
+  color: #0f0f1a;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 6px 18px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.card p {
+  color: #aaaaaa;
+  font-size: 0.95rem;
+  margin-top: 8px;
+}
+
+.cv {
+  color: #00d4aa !important;
+  font-size: 0.85rem !important;
+  margin-top: 12px !important;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 32px;
+  color: #aaaaaa;
+  border-top: 1px solid #2a2a4a;
+}
+
+footer a {
+  color: #00d4aa;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+.best-badge {
+  background: #ffd700;
+  color: #0f0f1a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
